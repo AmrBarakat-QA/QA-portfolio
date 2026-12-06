@@ -18,4 +18,4 @@ Manual testing project focused on the login functionality of [saucedemo.com](htt
 - SDLC/STLC fundamentals
 
 ## Files
-- `First_Manual_testing_proj.pdf` – Full test case documentation with steps, expected/actual results, and status
+- `saucedemo-manual-testing.md` – Full test case documentation with steps, expected/actual results, and status
